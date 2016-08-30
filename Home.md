@@ -20,6 +20,7 @@ Welcome to RedCrafts<sup>TM</sup> wiki.
 2. Click on "Clone or download".
 3. Choose "Open in Desktop" (recommended)
 4. Start coding.
+5. **If you are a contributor then fork the code and then download instead of clone and download. You can contribute by raising a pull request to merge the code in master.**
 
 **Note:**
 * To know more about Github operations, visit [Github Basics] (https://git-scm.com/book/en/v2/Getting-Started-Git-Basics).
